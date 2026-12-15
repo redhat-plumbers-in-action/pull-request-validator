@@ -432,7 +432,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@octokit/plugin-paginate-rest@npm:14.0.0, @octokit/plugin-paginate-rest@npm:^14.0.0":
+"@octokit/openapi-types@npm:^29.0.1":
+  version: 29.0.1
+  resolution: "@octokit/openapi-types@npm:29.0.1"
+  checksum: 10/843b0ad4891152e0e22c3c6527602992448dc6aec92d9d90f5e9b5c4ceb440224e911d3fdb583be0af06d2db7b93b4bc5663450d8117b818df8e77c407af877d
+  languageName: node
+  linkType: hard
+
+"@octokit/openapi-types@npm:^30.0.0":
+  version: 30.0.0
+  resolution: "@octokit/openapi-types@npm:30.0.0"
+  checksum: 10/c6e8928b1cc08b480d696656c312c88c5c060fdd81de47e7d131d72ffaa9b50307b8480bd64428feb6d5c0121a0b9d1373e996ab00c1e4af4f3cc6093d54869b
+  languageName: node
+  linkType: hard
+
+"@octokit/plugin-paginate-rest@npm:16.0.0":
+  version: 16.0.0
+  resolution: "@octokit/plugin-paginate-rest@npm:16.0.0"
+  dependencies:
+    "@octokit/types": "npm:^18.0.0"
+  peerDependencies:
+    "@octokit/core": ">=6"
+  checksum: 10/1676b2e2a15028c193c8894d936ef9ebebe73683a4f0104e598698a87a63b47a916186009fdba988c42f2213be948af7c3d12d9b8a354c51b6f634ce57fdcbc8
+  languageName: node
+  linkType: hard
+
+"@octokit/plugin-paginate-rest@npm:^14.0.0":
   version: 14.0.0
   resolution: "@octokit/plugin-paginate-rest@npm:14.0.0"
   dependencies:
@@ -510,12 +535,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@octokit/types@npm:16.0.0, @octokit/types@npm:^16.0.0":
+"@octokit/types@npm:19.0.0":
+  version: 19.0.0
+  resolution: "@octokit/types@npm:19.0.0"
+  dependencies:
+    "@octokit/openapi-types": "npm:^30.0.0"
+  checksum: 10/b55b56983b5e3fb38901b367f7f097e0bbec92d908c14376a9c18a327c10fa063ec1fffee646119f1e60fbd85904fc168542183b2d2f8ab33499a4483efe985f
+  languageName: node
+  linkType: hard
+
+"@octokit/types@npm:^16.0.0":
   version: 16.0.0
   resolution: "@octokit/types@npm:16.0.0"
   dependencies:
     "@octokit/openapi-types": "npm:^27.0.0"
   checksum: 10/03d5cfc29556a9b53eae8beb1bf15c0b704dc722db2c51b53f093f3c3ee6c1d8e20b682be8117a3a17034b458be7746d1b22aaefb959ceb5152ad7589b39e2c9
+  languageName: node
+  linkType: hard
+
+"@octokit/types@npm:^18.0.0":
+  version: 18.0.0
+  resolution: "@octokit/types@npm:18.0.0"
+  dependencies:
+    "@octokit/openapi-types": "npm:^29.0.1"
+  checksum: 10/40cdc058e18295d838f7f0680bf839d7622fe23e1467166a9d2df4b3a8dff995f088c3f132b0b789fb27213647f6dc3a84f286c099de5c4a5a0b858fb07b4e55
   languageName: node
   linkType: hard
 
@@ -1464,10 +1507,10 @@ __metadata:
     "@actions/core": "npm:3.0.1"
     "@actions/github": "npm:9.1.1"
     "@octokit/core": "npm:7.0.6"
-    "@octokit/plugin-paginate-rest": "npm:14.0.0"
+    "@octokit/plugin-paginate-rest": "npm:16.0.0"
     "@octokit/plugin-throttling": "npm:11.0.3"
     "@octokit/rest": "npm:22.0.1"
-    "@octokit/types": "npm:16.0.0"
+    "@octokit/types": "npm:19.0.0"
     "@probot/octokit-plugin-config": "npm:4.1.0"
     "@total-typescript/ts-reset": "npm:0.6.1"
     "@types/node": "npm:26.6.12"
