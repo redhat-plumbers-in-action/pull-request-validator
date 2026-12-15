@@ -1441,12 +1441,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.8.3":
-  version: 3.8.3
-  resolution: "prettier@npm:3.8.3"
+"prettier@npm:3.10.3":
+  version: 3.10.3
+  resolution: "prettier@npm:3.10.3"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10/4b3b12cbb29e4c96bed936e5d070167552500c18d37676fb3e0caae6199c42860662608e4dc116230698f6e2bb0267ef2548158224c92d40f188d309d72fdd6f
+  checksum: 10/45b173b97062db81e82d58d46ee6d88c6053d6607973aa22fa86e33e9ec6fcc52fa52bb2314053c9665766df3e58b264945ec095e8325df3e1f26b7a40ff8947
   languageName: node
   linkType: hard
 
@@ -1474,7 +1474,7 @@ __metadata:
     "@vitest/coverage-v8": "npm:4.1.5"
     deepmerge: "npm:4.3.1"
     esbuild: "npm:^0.28.0"
-    prettier: "npm:3.8.3"
+    prettier: "npm:3.10.3"
     ts-node: "npm:10.9.2"
     typescript: "npm:6.0.3"
     vitest: "npm:4.1.5"
